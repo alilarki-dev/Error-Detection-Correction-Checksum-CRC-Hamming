@@ -1,0 +1,39 @@
+$ python checksum/checksum.py 11111111 00000001
+Sender checksum: 11111110
+Sent words: 11111111 00000001
+Receiver sum: 11111111
+Validation: valid
+
+$ python checksum/checksum.py 11111111 00000001 --received 11111110 00000001
+Sender checksum: 11111110
+Sent words: 11111111 00000001
+Receiver sum: 11111110
+Validation: invalid
+
+$ python crc/crc.py 1101011011 10011
+Remainder: 1110
+Transmitted codeword: 11010110111110
+Receiver remainder: 0000
+Validation: valid
+
+$ python crc/crc.py 1101011011 10011 --received 11010110111111
+Remainder: 1110
+Transmitted codeword: 11010110111110
+Receiver remainder: 0001
+Validation: invalid
+
+$ python hamming/hamming.py 1011
+Codeword: 0110011
+Received: 0110011
+Syndrome: 0
+Corrected: 0110011
+Recovered data: 1011
+Note: plain Hamming code does not reliably detect two-bit errors.
+
+$ python hamming/hamming.py 1011 --flip 4
+Codeword: 0110011
+Received: 0111011
+Syndrome: 4
+Corrected: 0110011
+Recovered data: 1011
+Note: plain Hamming code does not reliably detect two-bit errors.

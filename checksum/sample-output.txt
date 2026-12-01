@@ -1,0 +1,4 @@
+Sender checksum: 11111110
+Sent words: 11111111 00000001
+Receiver sum: 11111111
+Validation: valid

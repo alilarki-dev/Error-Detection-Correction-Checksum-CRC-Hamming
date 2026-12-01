@@ -1,0 +1,6 @@
+Codeword: 0110011
+Received: 0111011
+Syndrome: 4
+Corrected: 0110011
+Recovered data: 1011
+Note: plain Hamming code does not reliably detect two-bit errors.

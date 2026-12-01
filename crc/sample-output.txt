@@ -1,0 +1,4 @@
+Remainder: 1110
+Transmitted codeword: 11010110111110
+Receiver remainder: 0000
+Validation: valid
